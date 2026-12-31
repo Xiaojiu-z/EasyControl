@@ -3,12 +3,15 @@
 EasyControl: Adding Efficient and Flexible Control for Diffusion Transformer
 
 <a href='https://easycontrolproj.github.io/'><img src='https://img.shields.io/badge/Project-Page-green'></a>
-<a href='https://arxiv.org/pdf/2503.07027'><img src='https://img.shields.io/badge/Technique-Report-red'></a> 
+<a href='https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_EasyControl_Adding_Efficient_and_Flexible_Control_for_Diffusion_Transformer_ICCV_2025_paper.pdf'><img src='https://img.shields.io/badge/ICCV_2025-Paper-b31b1b.svg'></a>
+<a href='https://arxiv.org/abs/2503.07027'><img src='https://img.shields.io/badge/arXiv-2503.07027-red'></a>
 <a href="https://huggingface.co/Xiaojiu-Z/EasyControl/"><img src="https://img.shields.io/badge/🤗_HuggingFace-Model-ffbd45.svg" alt="HuggingFace"></a>
 <a href='https://huggingface.co/spaces/jamesliu1217/EasyControl'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-blue'></a>
 <a href='https://huggingface.co/spaces/jamesliu1217/EasyControl_Ghibli'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Ghibli_Spaces-purple'></a>
 
-> *[Yuxuan Zhang](https://xiaojiu-z.github.io/YuxuanZhang.github.io/), [Yirui Yuan](https://github.com/Reynoldyy), [Yiren Song](https://scholar.google.com.hk/citations?user=L2YS0jgAAAAJ), [Haofan Wang](https://haofanwang.github.io/), [Jiaming Liu](https://scholar.google.com/citations?user=SmL7oMQAAAAJ&hl=en)*
+> [Yuxuan Zhang](https://xiaojiu-z.github.io/YuxuanZhang.github.io/)<sup>*</sup>, [Yirui Yuan](https://reynoldyy.github.io/)<sup>*</sup>, [Yiren Song](https://scholar.google.com.hk/citations?user=L2YS0jgAAAAJ), [Haofan Wang](https://haofanwang.github.io/), [Jiaming Liu](https://jiamingliu.xyz/)<sup>&dagger;</sup>
+> <br>
+> <sub><sup>*</sup>Equal contribution. &nbsp; <sup>&dagger;</sup>Corresponding author.</sub>
 > <br>
 > The Chinese University of Hong Kong, ShanghaiTech University, Tiamat AI, Alibaba Group, National University of Singapore, Liblib AI
 
@@ -406,10 +409,12 @@ Reach out: **jmliu1217@gmail.com (wechat: jiaming068870)**
 
 ## Citation
 ```bibtex
-@article{zhang2025easycontrol,
-  title={EasyControl: Adding Efficient and Flexible Control for Diffusion Transformer},
-  author={Zhang, Yuxuan and Yuan, Yirui and Song, Yiren and Wang, Haofan and Liu, Jiaming},
-  journal={arXiv preprint arXiv:2503.07027},
-  year={2025}
+@InProceedings{Zhang_2025_ICCV,
+    author    = {Zhang, Yuxuan and Yuan, Yirui and Song, Yiren and Wang, Haofan and Liu, Jiaming},
+    title     = {EasyControl: Adding Efficient and Flexible Control for Diffusion Transformer},
+    booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
+    month     = {October},
+    year      = {2025},
+    pages     = {19513-19524}
 }
 ```
