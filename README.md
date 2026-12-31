@@ -9,9 +9,9 @@ EasyControl: Adding Efficient and Flexible Control for Diffusion Transformer
 <a href='https://huggingface.co/spaces/jamesliu1217/EasyControl'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-blue'></a>
 <a href='https://huggingface.co/spaces/jamesliu1217/EasyControl_Ghibli'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Ghibli_Spaces-purple'></a>
 
-> [Yuxuan Zhang](https://xiaojiu-z.github.io/YuxuanZhang.github.io/)<sup>*</sup>, [Yirui Yuan](https://reynoldyy.github.io/)<sup>*</sup>, [Yiren Song](https://scholar.google.com.hk/citations?user=L2YS0jgAAAAJ), [Haofan Wang](https://haofanwang.github.io/), [Jiaming Liu](https://jiamingliu.xyz/)<sup>&dagger;</sup>
+> [Yuxuan Zhang](https://xiaojiu-z.github.io/YuxuanZhang.github.io/)<sup>&#42;</sup>, [Yirui Yuan](https://reynoldyy.github.io/)<sup>&#42;</sup>, [Yiren Song](https://scholar.google.com.hk/citations?user=L2YS0jgAAAAJ), [Haofan Wang](https://haofanwang.github.io/), [Jiaming Liu](https://jiamingliu.xyz/)<sup>&dagger;</sup>
 > <br>
-> <sub><sup>*</sup>Equal contribution. &nbsp; <sup>&dagger;</sup>Corresponding author.</sub>
+> <sub><sup>&#42;</sup>Equal contribution. &nbsp; <sup>&dagger;</sup>Corresponding author.</sub>
 > <br>
 > The Chinese University of Hong Kong, ShanghaiTech University, Tiamat AI, Alibaba Group, National University of Singapore, Liblib AI
 
